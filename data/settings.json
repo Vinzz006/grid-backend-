@@ -1,0 +1,12 @@
+{
+  "battery_critical": 28,
+  "solar_capacity": 150,
+  "wind_capacity": 80,
+  "load_base": 100.0,
+  "grid_import_limit": 100,
+  "auto_optimization": true,
+  "email_alerts": true,
+  "push_notifications": true,
+  "update_interval": 5,
+  "max_load": 200
+}
